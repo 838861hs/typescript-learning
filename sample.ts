@@ -102,3 +102,22 @@ function addNumbers(a: number, b: number): number {
 
 const result: number = addNumbers(10, 20);
 console.log(result);
+
+//関数のオプショナルパラメーター
+function printMessage(message?: string) {
+  if (message) {
+    console.log(message);
+  } else {
+    console.log("no message provided.");
+  }
+}
+
+printMessage("hello,world!");
+printMessage();
+
+//関数型の構文
+let myFunction: (arg1: number, arg2: string) => boolean;
+
+myFunction = (a, b) => typeof a === "number" && typeof b === "string";
+
+myFunction(10, "test");
